@@ -1,0 +1,32 @@
+# canuds diagnostic log parser — one service, zero external dependencies.
+#
+#   docker compose up --build
+#   curl -sS -F file=@samples/valid/obd_session.log \
+#        http://127.0.0.1:8080/api/parse | python3 -m json.tool | less
+#
+services:
+  canuds-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: canuds-api:1.0.0
+    container_name: canuds-api
+    ports:
+      - "8080:8080"
+    environment:
+      CANUDS_HOST: "0.0.0.0"
+      CANUDS_PORT: "8080"
+      TMPDIR: "/tmp"
+    # The parser is streaming and measured at ~22 MiB peak RSS on a 20 MB
+    # log; the 300 MB run stays far below the 64 MiB requirement.
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8080/healthz', timeout=3).status == 200 else 1)"
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 3s
+    restart: unless-stopped

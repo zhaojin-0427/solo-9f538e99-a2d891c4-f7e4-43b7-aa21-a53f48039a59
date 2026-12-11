@@ -1,0 +1,125 @@
+{
+  "_comment": "Hand-derived semantic oracle for the shipped fixtures. tools/verify.py checks these assertions against parser output independently of the *.expected.json regression snapshots.",
+  "samples/valid/obd_session.log": {
+    "summary": {
+      "lines_total": 35,
+      "bad_lines": 0,
+      "frames_total": 35,
+      "frames_in_scope": 33,
+      "frames_out_of_scope": 2,
+      "request_messages": 11,
+      "response_messages": 13,
+      "requests_total": 11,
+      "functional_requests": 2,
+      "physical_requests": 9,
+      "result_rows": 25,
+      "answered": 11,
+      "timeout": 14,
+      "corrupt": 0,
+      "pending_indicators_0x78": 2,
+      "corrupt_messages": 0,
+      "unmatched_responses": 0
+    },
+    "rows_count_by_status": {"answered": 11, "timeout": 14, "corrupt": 0},
+    "rows": [
+      {"result_id": "R0001-E0", "request_line": 1, "request_can_id": "0x7E0", "addressing": "physical", "ecu": "0x7E8", "service": "01", "status": "answered", "response.uds_hex": "410C1AF8", "response.decoded.pid_decoded.value": 1726.0, "timing.final_response_latency_ms": 20.0, "timing.within_limit": true},
+      {"result_id": "R0002-E1", "request_line": 3, "request_can_id": "0x7E1", "ecu": "0x7E9", "service": "09", "status": "answered", "response.uds_hex": "490201314847424834314A584D4E313039313836", "response.decoded.vin": "1HGBH41JXMN109186", "response.line_start": 4, "response.line_end": 6, "timing.final_response_latency_ms": 30.0},
+      {"result_id": "R0003-E0", "request_line": 7, "request_can_id": "0x7DF", "addressing": "functional", "ecu": "0x7E8", "service": "01", "status": "answered", "response.uds_hex": "4100BE3FA813", "timing.final_response_latency_ms": 15.0},
+      {"result_id": "R0003-E2", "ecu": "0x7EA", "status": "answered", "response.uds_hex": "410018000000", "timing.final_response_latency_ms": 25.0},
+      {"result_id": "R0003-E3", "ecu": "0x7EB", "status": "answered", "service": "01", "timing.pending_count": 1, "timing.first_response_latency_ms": 20.0, "timing.final_response_latency_ms": 1200.0, "timing.within_limit": true, "response.uds_hex": "410018000000", "pending_responses.0.nrc": "78", "pending_responses.0.line": 9},
+      {"result_id": "R0003-E1", "ecu": "0x7E9", "status": "timeout", "timeout.reason": "no_response", "timeout.pending_count": 0},
+      {"result_id": "R0003-E4", "ecu": "0x7EC", "status": "timeout"},
+      {"result_id": "R0003-E5", "ecu": "0x7ED", "status": "timeout"},
+      {"result_id": "R0003-E6", "ecu": "0x7EE", "status": "timeout"},
+      {"result_id": "R0003-E7", "ecu": "0x7EF", "status": "timeout"},
+      {"result_id": "R0004-E5", "request_line": 12, "request_can_id": "0x7E5", "ecu": "0x7ED", "service": "22", "status": "answered", "response.uds_hex": "62F190314847424834314A584D4E313039313836", "response.decoded.did": "F190", "response.decoded.vin": "1HGBH41JXMN109186", "response.line_start": 13, "response.line_end": 18},
+      {"result_id": "R0005-E6", "request_line": 14, "request_can_id": "0x7E6", "ecu": "0x7EE", "service": "22", "status": "answered", "response.uds_hex": "62F187504152544E4F2D303030312D41", "response.decoded.did_text": "PARTNO-0001-A", "response.line_start": 15, "response.line_end": 19},
+      {"result_id": "R0006-E7", "request_line": 20, "ecu": "0x7EF", "service": "3E", "status": "answered", "response.uds_hex": "7E00", "timing.final_response_latency_ms": 10.0},
+      {"result_id": "R0007-E0", "request_line": 22, "ecu": "0x7E8", "service": "03", "status": "answered", "response.kind": "negative", "response.nrc": "11", "response.nrc_name": "serviceNotSupported", "response.uds_hex": "7F0311"},
+      {"result_id": "R0008-E1", "request_line": 24, "ecu": "0x7E9", "service": "01", "status": "timeout", "timeout.reason": "no_response"},
+      {"result_id": "R0009-E0", "request_line": 25, "request_can_id": "0x7DF", "ecu": "0x7E8", "status": "timeout"},
+      {"result_id": "R0009-E2", "ecu": "0x7EA", "status": "timeout", "timeout.reason": "no_final_response_after_pending", "timeout.pending_count": 1, "timing.pending_count": 1, "pending_responses.0.line": 26},
+      {"result_id": "R0009-E7", "ecu": "0x7EF", "status": "timeout"},
+      {"result_id": "R0010-E6", "request_line": 27, "request_can_id": "0x7E6", "ecu": "0x7EE", "service": "2E", "status": "answered", "request_uds_hex": "2EF190314847424834314A584D4E313039313836", "response.uds_hex": "6EF190", "response.line_start": 31, "timing.final_response_latency_ms": 50.0, "timing.within_limit": true},
+      {"result_id": "R0011-E0", "request_line": 34, "ecu": "0x7E8", "service": "01", "status": "answered", "response.uds_hex": "41056E", "response.decoded.pid_decoded.value": 70, "timing.final_response_latency_ms": 20.0, "timing.within_limit": true}
+    ],
+    "corruptions": [],
+    "bad_lines": [],
+    "unmatched": []
+  },
+  "samples/valid/plain_candump_spaced.log": {
+    "summary": {"lines_total": 4, "bad_lines": 0, "frames_in_scope": 4, "requests_total": 2, "result_rows": 9, "answered": 2, "timeout": 7, "corrupt": 0, "corrupt_messages": 0},
+    "rows": [
+      {"result_id": "R0001-E0", "request_line": 1, "request_time": null, "ecu": "0x7E8", "service": "01", "status": "answered", "response.uds_hex": "410C1AF8"},
+      {"result_id": "R0002-E0", "request_line": 3, "request_can_id": "0x7DF", "addressing": "functional", "status": "answered", "response.uds_hex": "4100BE3FA813"},
+      {"result_id": "R0002-E1", "ecu": "0x7E9", "status": "timeout"},
+      {"result_id": "R0002-E7", "ecu": "0x7EF", "status": "timeout"}
+    ]
+  },
+  "samples/valid/datetime_prefix.log": {
+    "summary": {"lines_total": 2, "bad_lines": 0, "requests_total": 1, "result_rows": 1, "answered": 1},
+    "rows": [
+      {"result_id": "R0001-E0", "request_line": 1, "request_time": "2024-12-11 00:00:00.000000", "ecu": "0x7E8", "service": "01", "status": "answered", "response.uds_hex": "410D3C", "response.decoded.pid_decoded.value": 60, "timing.final_response_latency_ms": 50.0}
+    ]
+  },
+  "samples/bad/seq_gap.log": {
+    "summary": {"lines_total": 11, "bad_lines": 0, "requests_total": 4, "result_rows": 4, "answered": 3, "timeout": 0, "corrupt": 1, "corrupt_messages": 1},
+    "rows": [
+      {"result_id": "R0001-E0", "request_line": 1, "ecu": "0x7E8", "status": "answered", "response.uds_hex": "4100BE3FA813"},
+      {"result_id": "R0002-E1", "request_line": 3, "ecu": "0x7E9", "service": "09", "status": "corrupt", "corruption.reason": "sequence_gap", "corruption.line": 6, "corruption.line_start": 4, "corruption.expected_sequence": 2, "corruption.actual_sequence": 3},
+      {"result_id": "R0003-E2", "request_line": 8, "ecu": "0x7EA", "status": "answered", "response.uds_hex": "41056E"},
+      {"result_id": "R0004-E0", "request_line": 10, "ecu": "0x7E8", "status": "answered", "response.uds_hex": "410D3C"}
+    ],
+    "corruptions": [
+      {"reason": "sequence_gap", "line": 6, "line_start": 4, "line_end": 6, "expected_sequence": 2, "actual_sequence": 3, "can_id": "0x7E9"}
+    ]
+  },
+  "samples/bad/missing_ff.log": {
+    "summary": {"lines_total": 8, "bad_lines": 0, "requests_total": 3, "result_rows": 3, "answered": 3, "corrupt": 0, "corrupt_messages": 1},
+    "rows": [
+      {"result_id": "R0001-E0", "request_line": 1, "ecu": "0x7E8", "status": "answered"},
+      {"result_id": "R0002-E0", "request_line": 5, "ecu": "0x7E8", "status": "answered", "response.uds_hex": "410C1AF8"},
+      {"result_id": "R0003-E1", "request_line": 7, "ecu": "0x7E9", "status": "answered", "response.uds_hex": "410550"}
+    ],
+    "corruptions": [
+      {"reason": "missing_first_frame", "line": 3, "line_start": 3, "actual_sequence": 1, "can_id": "0x7E8"}
+    ]
+  },
+  "samples/bad/length_mismatch.log": {
+    "summary": {"lines_total": 7, "bad_lines": 0, "requests_total": 3, "result_rows": 3, "answered": 2, "corrupt": 1, "corrupt_messages": 1},
+    "rows": [
+      {"result_id": "R0001-E0", "request_line": 1, "ecu": "0x7E8", "status": "answered"},
+      {"result_id": "R0002-E5", "request_line": 3, "ecu": "0x7ED", "service": "22", "status": "corrupt", "corruption.reason": "length_mismatch", "corruption.line": 5, "corruption.line_start": 4, "corruption.declared_length": 20},
+      {"result_id": "R0003-E2", "request_line": 6, "ecu": "0x7EA", "status": "answered", "response.uds_hex": "410D46"}
+    ],
+    "corruptions": [
+      {"reason": "length_mismatch", "line": 5, "line_start": 4, "line_end": 5, "declared_length": 20, "can_id": "0x7ED"}
+    ]
+  },
+  "samples/bad/bad_lines.log": {
+    "summary": {"lines_total": 8, "bad_lines": 4, "requests_total": 2, "result_rows": 2, "answered": 2, "corrupt_messages": 0},
+    "rows": [
+      {"result_id": "R0001-E0", "request_line": 1, "ecu": "0x7E8", "status": "answered", "response.uds_hex": "410C1AF8"},
+      {"result_id": "R0002-E1", "request_line": 7, "ecu": "0x7E9", "status": "answered", "response.uds_hex": "410550"}
+    ],
+    "bad_lines": [
+      {"line": 3, "reason": "unrecognized_line"},
+      {"line": 4, "reason": "bad_hex_payload"},
+      {"line": 5, "reason": "bad_hex_payload"},
+      {"line": 6, "reason": "dlc_length_mismatch"}
+    ]
+  },
+  "samples/bad/truncated_tail.log": {
+    "summary": {"lines_total": 6, "bad_lines": 1, "frames_in_scope": 5, "requests_total": 2, "result_rows": 2, "answered": 1, "corrupt": 1, "corrupt_messages": 1},
+    "rows": [
+      {"result_id": "R0001-E0", "request_line": 1, "ecu": "0x7E8", "status": "answered"},
+      {"result_id": "R0002-E1", "request_line": 3, "ecu": "0x7E9", "service": "09", "status": "corrupt", "corruption.reason": "length_mismatch", "corruption.line": 5, "corruption.line_start": 4}
+    ],
+    "corruptions": [
+      {"reason": "length_mismatch", "line": 5, "line_start": 4, "declared_length": 20, "can_id": "0x7E9"}
+    ],
+    "bad_lines": [
+      {"line": 6, "reason": "bad_hex_payload"}
+    ]
+  }
+}

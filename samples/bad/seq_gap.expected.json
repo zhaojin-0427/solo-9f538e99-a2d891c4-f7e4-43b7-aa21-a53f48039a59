@@ -1,0 +1,292 @@
+{
+  "schema": "canuds-parse/v1",
+  "generator": "canuds/1.0.0",
+  "options": {
+    "first_timeout_ms": 50.0,
+    "pending_extend_ms": 5000.0,
+    "functional_ecu_count": 8,
+    "virtual_dt_ms": 1.0
+  },
+  "results": [
+    {
+      "result_id": "R0001-E0",
+      "request_seq": 1,
+      "request_line": 1,
+      "request_time": "1733875200.000000",
+      "request_time_sec": 1733875200.0,
+      "request_can_id": "0x7E0",
+      "request_can_id_dec": 2016,
+      "addressing": "physical",
+      "ecu_index": 0,
+      "ecu": "0x7E8",
+      "ecu_id": "7E8",
+      "ecu_name": "ECU_7E8",
+      "service": "01",
+      "service_name": "OBD_MODE_01_CURRENT_POWERTRAIN_DATA",
+      "request_uds_hex": "0100",
+      "request_decoded": {
+        "subfunction": "0x00",
+        "data_hex": "",
+        "pid": "00",
+        "pid_int": 0
+      },
+      "status": "answered",
+      "timing": {
+        "request_time_sec": 1733875200.0,
+        "first_response_latency_ms": 20.0,
+        "final_response_latency_ms": 20.0,
+        "first_deadline_ms": 50.0,
+        "pending_count": 0,
+        "last_pending_time_sec": null,
+        "extended_deadline_ms": null,
+        "applicable_deadline_sec": 1733875200.05,
+        "within_limit": true
+      },
+      "pending_responses": [],
+      "response": {
+        "can_id": "0x7E8",
+        "line_start": 2,
+        "line_end": 2,
+        "time": "1733875200.020000",
+        "time_sec": 1733875200.02,
+        "frame_count": 1,
+        "uds_hex": "4100BE3FA813",
+        "kind": "positive",
+        "positive": true,
+        "response_sid": "41",
+        "service": "01",
+        "service_name": "OBD_MODE_01_CURRENT_POWERTRAIN_DATA",
+        "data_hex": "00BE3FA813",
+        "nrc": null,
+        "nrc_name": null,
+        "decoded": {
+          "pid": "00",
+          "pid_int": 0,
+          "pid_decoded": {
+            "name": "supported_pids_bitmap",
+            "value": "BE3FA813",
+            "unit": "bitmap"
+          }
+        }
+      },
+      "timeout": null,
+      "corruption": null
+    },
+    {
+      "result_id": "R0002-E1",
+      "request_seq": 2,
+      "request_line": 3,
+      "request_time": "1733875201.000000",
+      "request_time_sec": 1733875201.0,
+      "request_can_id": "0x7E1",
+      "request_can_id_dec": 2017,
+      "addressing": "physical",
+      "ecu_index": 1,
+      "ecu": "0x7E9",
+      "ecu_id": "7E9",
+      "ecu_name": "ECU_7E9",
+      "service": "09",
+      "service_name": "OBD_MODE_09_VEHICLE_INFORMATION",
+      "request_uds_hex": "0902",
+      "request_decoded": {
+        "subfunction": "0x02",
+        "data_hex": "",
+        "pid": "02",
+        "pid_int": 2,
+        "info_type": "VIN"
+      },
+      "status": "corrupt",
+      "timing": {
+        "request_time_sec": 1733875201.0,
+        "first_response_latency_ms": 30.0,
+        "final_response_latency_ms": null,
+        "first_deadline_ms": 50.0,
+        "pending_count": 0,
+        "last_pending_time_sec": null,
+        "extended_deadline_ms": null,
+        "applicable_deadline_sec": null,
+        "within_limit": null
+      },
+      "pending_responses": [],
+      "response": null,
+      "timeout": null,
+      "corruption": {
+        "reason": "sequence_gap",
+        "reason_label_zh": "续帧序号跳变",
+        "can_id": "0x7E9",
+        "line": 6,
+        "line_start": 4,
+        "line_end": 6,
+        "detail": "ConsecutiveFrame sequence jump at line 6: expected SN 2 but received SN 3 (transfer started at line 4, declared 20 bytes, 13 assembled)",
+        "expected_sequence": 2,
+        "actual_sequence": 3,
+        "declared_length": 20
+      }
+    },
+    {
+      "result_id": "R0003-E2",
+      "request_seq": 3,
+      "request_line": 8,
+      "request_time": "1733875202.000000",
+      "request_time_sec": 1733875202.0,
+      "request_can_id": "0x7E2",
+      "request_can_id_dec": 2018,
+      "addressing": "physical",
+      "ecu_index": 2,
+      "ecu": "0x7EA",
+      "ecu_id": "7EA",
+      "ecu_name": "ECU_7EA",
+      "service": "01",
+      "service_name": "OBD_MODE_01_CURRENT_POWERTRAIN_DATA",
+      "request_uds_hex": "0105",
+      "request_decoded": {
+        "subfunction": "0x05",
+        "data_hex": "",
+        "pid": "05",
+        "pid_int": 5
+      },
+      "status": "answered",
+      "timing": {
+        "request_time_sec": 1733875202.0,
+        "first_response_latency_ms": 20.0,
+        "final_response_latency_ms": 20.0,
+        "first_deadline_ms": 50.0,
+        "pending_count": 0,
+        "last_pending_time_sec": null,
+        "extended_deadline_ms": null,
+        "applicable_deadline_sec": 1733875202.05,
+        "within_limit": true
+      },
+      "pending_responses": [],
+      "response": {
+        "can_id": "0x7EA",
+        "line_start": 9,
+        "line_end": 9,
+        "time": "1733875202.020000",
+        "time_sec": 1733875202.02,
+        "frame_count": 1,
+        "uds_hex": "41056E",
+        "kind": "positive",
+        "positive": true,
+        "response_sid": "41",
+        "service": "01",
+        "service_name": "OBD_MODE_01_CURRENT_POWERTRAIN_DATA",
+        "data_hex": "056E",
+        "nrc": null,
+        "nrc_name": null,
+        "decoded": {
+          "pid": "05",
+          "pid_int": 5,
+          "pid_decoded": {
+            "name": "engine_coolant_temperature",
+            "value": 70,
+            "unit": "degC"
+          }
+        }
+      },
+      "timeout": null,
+      "corruption": null
+    },
+    {
+      "result_id": "R0004-E0",
+      "request_seq": 4,
+      "request_line": 10,
+      "request_time": "1733875203.000000",
+      "request_time_sec": 1733875203.0,
+      "request_can_id": "0x7E0",
+      "request_can_id_dec": 2016,
+      "addressing": "physical",
+      "ecu_index": 0,
+      "ecu": "0x7E8",
+      "ecu_id": "7E8",
+      "ecu_name": "ECU_7E8",
+      "service": "01",
+      "service_name": "OBD_MODE_01_CURRENT_POWERTRAIN_DATA",
+      "request_uds_hex": "010D",
+      "request_decoded": {
+        "subfunction": "0x0D",
+        "data_hex": "",
+        "pid": "0D",
+        "pid_int": 13
+      },
+      "status": "answered",
+      "timing": {
+        "request_time_sec": 1733875203.0,
+        "first_response_latency_ms": 15.0,
+        "final_response_latency_ms": 15.0,
+        "first_deadline_ms": 50.0,
+        "pending_count": 0,
+        "last_pending_time_sec": null,
+        "extended_deadline_ms": null,
+        "applicable_deadline_sec": 1733875203.05,
+        "within_limit": true
+      },
+      "pending_responses": [],
+      "response": {
+        "can_id": "0x7E8",
+        "line_start": 11,
+        "line_end": 11,
+        "time": "1733875203.015000",
+        "time_sec": 1733875203.015,
+        "frame_count": 1,
+        "uds_hex": "410D3C",
+        "kind": "positive",
+        "positive": true,
+        "response_sid": "41",
+        "service": "01",
+        "service_name": "OBD_MODE_01_CURRENT_POWERTRAIN_DATA",
+        "data_hex": "0D3C",
+        "nrc": null,
+        "nrc_name": null,
+        "decoded": {
+          "pid": "0D",
+          "pid_int": 13,
+          "pid_decoded": {
+            "name": "vehicle_speed",
+            "value": 60,
+            "unit": "km/h"
+          }
+        }
+      },
+      "timeout": null,
+      "corruption": null
+    }
+  ],
+  "corrupt_messages": [
+    {
+      "reason": "sequence_gap",
+      "reason_label_zh": "续帧序号跳变",
+      "can_id": "0x7E9",
+      "line": 6,
+      "line_start": 4,
+      "line_end": 6,
+      "detail": "ConsecutiveFrame sequence jump at line 6: expected SN 2 but received SN 3 (transfer started at line 4, declared 20 bytes, 13 assembled)",
+      "expected_sequence": 2,
+      "actual_sequence": 3,
+      "declared_length": 20
+    }
+  ],
+  "bad_lines": [],
+  "unmatched_responses": [],
+  "summary": {
+    "lines_total": 11,
+    "lines_ignored_comments_blank": 0,
+    "bad_lines": 0,
+    "frames_total": 11,
+    "frames_in_scope": 11,
+    "frames_out_of_scope": 0,
+    "iso_tp_messages_reassembled": 7,
+    "request_messages": 4,
+    "response_messages": 3,
+    "requests_total": 4,
+    "functional_requests": 0,
+    "physical_requests": 4,
+    "result_rows": 4,
+    "answered": 3,
+    "timeout": 0,
+    "corrupt": 1,
+    "pending_indicators_0x78": 0,
+    "corrupt_messages": 1,
+    "unmatched_responses": 0
+  }
+}

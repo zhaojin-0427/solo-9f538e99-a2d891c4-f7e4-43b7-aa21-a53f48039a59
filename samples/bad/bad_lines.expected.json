@@ -1,0 +1,189 @@
+{
+  "schema": "canuds-parse/v1",
+  "generator": "canuds/1.0.0",
+  "options": {
+    "first_timeout_ms": 50.0,
+    "pending_extend_ms": 5000.0,
+    "functional_ecu_count": 8,
+    "virtual_dt_ms": 1.0
+  },
+  "results": [
+    {
+      "result_id": "R0001-E0",
+      "request_seq": 1,
+      "request_line": 1,
+      "request_time": "1733875200.000000",
+      "request_time_sec": 1733875200.0,
+      "request_can_id": "0x7E0",
+      "request_can_id_dec": 2016,
+      "addressing": "physical",
+      "ecu_index": 0,
+      "ecu": "0x7E8",
+      "ecu_id": "7E8",
+      "ecu_name": "ECU_7E8",
+      "service": "01",
+      "service_name": "OBD_MODE_01_CURRENT_POWERTRAIN_DATA",
+      "request_uds_hex": "010C",
+      "request_decoded": {
+        "subfunction": "0x0C",
+        "data_hex": "",
+        "pid": "0C",
+        "pid_int": 12
+      },
+      "status": "answered",
+      "timing": {
+        "request_time_sec": 1733875200.0,
+        "first_response_latency_ms": 20.0,
+        "final_response_latency_ms": 20.0,
+        "first_deadline_ms": 50.0,
+        "pending_count": 0,
+        "last_pending_time_sec": null,
+        "extended_deadline_ms": null,
+        "applicable_deadline_sec": 1733875200.05,
+        "within_limit": true
+      },
+      "pending_responses": [],
+      "response": {
+        "can_id": "0x7E8",
+        "line_start": 2,
+        "line_end": 2,
+        "time": "1733875200.020000",
+        "time_sec": 1733875200.02,
+        "frame_count": 1,
+        "uds_hex": "410C1AF8",
+        "kind": "positive",
+        "positive": true,
+        "response_sid": "41",
+        "service": "01",
+        "service_name": "OBD_MODE_01_CURRENT_POWERTRAIN_DATA",
+        "data_hex": "0C1AF8",
+        "nrc": null,
+        "nrc_name": null,
+        "decoded": {
+          "pid": "0C",
+          "pid_int": 12,
+          "pid_decoded": {
+            "name": "engine_speed",
+            "value": 1726.0,
+            "unit": "rpm"
+          }
+        }
+      },
+      "timeout": null,
+      "corruption": null
+    },
+    {
+      "result_id": "R0002-E1",
+      "request_seq": 2,
+      "request_line": 7,
+      "request_time": "1733875203.000000",
+      "request_time_sec": 1733875203.0,
+      "request_can_id": "0x7E1",
+      "request_can_id_dec": 2017,
+      "addressing": "physical",
+      "ecu_index": 1,
+      "ecu": "0x7E9",
+      "ecu_id": "7E9",
+      "ecu_name": "ECU_7E9",
+      "service": "01",
+      "service_name": "OBD_MODE_01_CURRENT_POWERTRAIN_DATA",
+      "request_uds_hex": "0105",
+      "request_decoded": {
+        "subfunction": "0x05",
+        "data_hex": "",
+        "pid": "05",
+        "pid_int": 5
+      },
+      "status": "answered",
+      "timing": {
+        "request_time_sec": 1733875203.0,
+        "first_response_latency_ms": 20.0,
+        "final_response_latency_ms": 20.0,
+        "first_deadline_ms": 50.0,
+        "pending_count": 0,
+        "last_pending_time_sec": null,
+        "extended_deadline_ms": null,
+        "applicable_deadline_sec": 1733875203.05,
+        "within_limit": true
+      },
+      "pending_responses": [],
+      "response": {
+        "can_id": "0x7E9",
+        "line_start": 8,
+        "line_end": 8,
+        "time": "1733875203.020000",
+        "time_sec": 1733875203.02,
+        "frame_count": 1,
+        "uds_hex": "410550",
+        "kind": "positive",
+        "positive": true,
+        "response_sid": "41",
+        "service": "01",
+        "service_name": "OBD_MODE_01_CURRENT_POWERTRAIN_DATA",
+        "data_hex": "0550",
+        "nrc": null,
+        "nrc_name": null,
+        "decoded": {
+          "pid": "05",
+          "pid_int": 5,
+          "pid_decoded": {
+            "name": "engine_coolant_temperature",
+            "value": 40,
+            "unit": "degC"
+          }
+        }
+      },
+      "timeout": null,
+      "corruption": null
+    }
+  ],
+  "corrupt_messages": [],
+  "bad_lines": [
+    {
+      "line": 3,
+      "reason": "unrecognized_line",
+      "raw": "this line is pure garbage and not a candump frame",
+      "detail": "not a supported candump line format"
+    },
+    {
+      "line": 4,
+      "reason": "bad_hex_payload",
+      "raw": "(1733875001.000000) can0 7E8#06410",
+      "detail": "CAN id 7E8 has malformed hex data '06410' (odd length or non-hex)"
+    },
+    {
+      "line": 5,
+      "reason": "bad_hex_payload",
+      "raw": "(1733875002.000000) can0 7E0#02010",
+      "detail": "CAN id 7E0 has malformed hex data '02010' (odd length or non-hex)"
+    },
+    {
+      "line": 6,
+      "reason": "dlc_length_mismatch",
+      "raw": "  can0  7E9   [8]  02 09 02",
+      "detail": "declared DLC=8 but found 3 data bytes"
+    }
+  ],
+  "unmatched_responses": [],
+  "summary": {
+    "lines_total": 8,
+    "lines_ignored_comments_blank": 0,
+    "bad_lines": 4,
+    "frames_total": 4,
+    "frames_in_scope": 4,
+    "frames_out_of_scope": 0,
+    "iso_tp_messages_reassembled": 4,
+    "request_messages": 2,
+    "response_messages": 2,
+    "requests_total": 2,
+    "functional_requests": 0,
+    "physical_requests": 2,
+    "result_rows": 2,
+    "answered": 2,
+    "timeout": 0,
+    "corrupt": 0,
+    "pending_indicators_0x78": 0,
+    "corrupt_messages": 0,
+    "unmatched_responses": 0
+  }
+}

@@ -1,0 +1,13 @@
+.git
+.gitignore
+**__pycache__/
+**/*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+# Large / generated artifacts never needed inside the runtime image
+samples/large/
+*.log
+/tmp/
+# Local verification output
+output/

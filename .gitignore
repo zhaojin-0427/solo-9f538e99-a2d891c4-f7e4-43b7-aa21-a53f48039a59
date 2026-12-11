@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.actual
+/tmp/
+# Large generated stress logs (regenerate with tools/make_large_log.py)
+large_candump_*.log

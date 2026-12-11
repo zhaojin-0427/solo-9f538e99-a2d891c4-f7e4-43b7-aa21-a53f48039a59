@@ -1,0 +1,99 @@
+{
+  "bad/bad_lines.log": {
+    "dlc_mismatch_line6": 6,
+    "garbage_line3": 3,
+    "good2_req_line7": 7,
+    "good2_resp_line8": 8,
+    "good_req_line1": 1,
+    "good_resp_line2": 2,
+    "odd_hex_line4": 4,
+    "odd_hex_line5": 5
+  },
+  "bad/length_mismatch.log": {
+    "badlen_cf1_line5": 5,
+    "badlen_ff_line4": 4,
+    "badlen_req": 3,
+    "good1_req": 1,
+    "good1_resp": 2,
+    "good2_req": 6,
+    "good2_resp": 7
+  },
+  "bad/missing_ff.log": {
+    "good1_req": 1,
+    "good1_resp": 2,
+    "good2_req": 5,
+    "good2_resp": 6,
+    "good3_req": 7,
+    "good3_resp": 8,
+    "orphan_cf_line3": 3,
+    "orphan_cf_line4": 4
+  },
+  "bad/seq_gap.log": {
+    "bad_req_ecu1": 3,
+    "gap_cf1_line5": 5,
+    "gap_ff_line4": 4,
+    "gap_jump_line6": 6,
+    "gap_trailing_cf_line7": 7,
+    "good1_req": 1,
+    "good1_resp": 2,
+    "good2_req": 8,
+    "good2_resp": 9,
+    "good3_req": 10,
+    "good3_resp": 11
+  },
+  "bad/truncated_tail.log": {
+    "cut_tail_line6": 6,
+    "good_req_line1": 1,
+    "good_resp_line2": 2,
+    "trunc_cf1_line5": 5,
+    "trunc_ff_line4": 4,
+    "trunc_req_line3": 3
+  },
+  "valid/datetime_prefix.log": {
+    "req_speed": 1,
+    "resp_speed60": 2
+  },
+  "valid/obd_session.log": {
+    "ecu5_cf1": 16,
+    "ecu5_cf2": 18,
+    "ecu5_ff": 13,
+    "ecu6_cf1": 17,
+    "ecu6_cf2": 19,
+    "ecu6_ff": 15,
+    "fc_ecu6": 28,
+    "func1_ecu0_bitmap": 8,
+    "func1_ecu2_bitmap": 10,
+    "func1_ecu3_final": 11,
+    "func1_ecu3_pending": 9,
+    "func1_req": 7,
+    "func2_ecu2_pending": 26,
+    "func2_req": 25,
+    "out_of_scope_123": 32,
+    "out_of_scope_ext": 33,
+    "req_coolant_ecu0_tail": 34,
+    "req_did_f187_ecu6": 14,
+    "req_did_f190_ecu5": 12,
+    "req_dtc_ecu0": 22,
+    "req_rpm_ecu0": 1,
+    "req_silent_ecu1": 24,
+    "req_tp_ecu7": 20,
+    "req_vin_ecu1": 3,
+    "resp_coolant_ecu0_tail": 35,
+    "resp_nrc11_ecu0": 23,
+    "resp_rpm_ecu0": 2,
+    "resp_tp_ecu7": 21,
+    "vin_ecu1_cf1": 5,
+    "vin_ecu1_cf2": 6,
+    "vin_ecu1_ff": 4,
+    "write_ecu6_ack": 31,
+    "write_ecu6_cf1": 29,
+    "write_ecu6_cf2": 30,
+    "write_ecu6_ff": 27
+  },
+  "valid/plain_candump_spaced.log": {
+    "func_ecu0": 4,
+    "func_req": 3,
+    "req_rpm": 1,
+    "resp_rpm": 2
+  }
+}

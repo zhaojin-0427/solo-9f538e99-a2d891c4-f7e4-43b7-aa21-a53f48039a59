@@ -1,0 +1,8 @@
+# canuds has NO third-party runtime dependencies.
+#
+# The parser and HTTP API run on the Python 3.11+ standard library only
+# (http.server, argparse, json, re, dataclasses, ...).  This file is kept so
+# that tooling which expects a requirements.txt stays happy; do not add
+# packages unless the streaming/memory budget is re-evaluated.
+#
+# Tested with CPython 3.11 and 3.12.

@@ -1,0 +1,334 @@
+canuds verification — repo=/workspace
+work=/tmp/solo-develop.YwEBHdcs/output
+python=3.11.2
+
+=== 1/5 unit tests ===
+  PASS  unittest suite (22 tests)
+
+=== 2/5 golden reference regression ===
+  PASS  golden files present (8)
+  PASS  golden deep-equal samples/bad/bad_lines.log
+  PASS  golden deep-equal samples/bad/length_mismatch.log
+  PASS  golden deep-equal samples/bad/missing_ff.log
+  PASS  golden deep-equal samples/bad/seq_gap.log
+  PASS  golden deep-equal samples/bad/truncated_tail.log
+  PASS  golden deep-equal samples/valid/datetime_prefix.log
+  PASS  golden deep-equal samples/valid/obd_session.log
+  PASS  golden deep-equal samples/valid/plain_candump_spaced.log
+
+=== 3/5 hand-derived semantic oracle (samples/expectations.json) ===
+  PASS  obd_session.log summary.lines_total=35
+  PASS  obd_session.log summary.bad_lines=0
+  PASS  obd_session.log summary.frames_total=35
+  PASS  obd_session.log summary.frames_in_scope=33
+  PASS  obd_session.log summary.frames_out_of_scope=2
+  PASS  obd_session.log summary.request_messages=11
+  PASS  obd_session.log summary.response_messages=13
+  PASS  obd_session.log summary.requests_total=11
+  PASS  obd_session.log summary.functional_requests=2
+  PASS  obd_session.log summary.physical_requests=9
+  PASS  obd_session.log summary.result_rows=25
+  PASS  obd_session.log summary.answered=11
+  PASS  obd_session.log summary.timeout=14
+  PASS  obd_session.log summary.corrupt=0
+  PASS  obd_session.log summary.pending_indicators_0x78=2
+  PASS  obd_session.log summary.corrupt_messages=0
+  PASS  obd_session.log summary.unmatched_responses=0
+  PASS  obd_session.log rows status answered == 11
+  PASS  obd_session.log rows status timeout == 14
+  PASS  obd_session.log rows status corrupt == 0
+  PASS  obd_session.log R0001-E0.request_line
+  PASS  obd_session.log R0001-E0.request_can_id
+  PASS  obd_session.log R0001-E0.addressing
+  PASS  obd_session.log R0001-E0.ecu
+  PASS  obd_session.log R0001-E0.service
+  PASS  obd_session.log R0001-E0.status
+  PASS  obd_session.log R0001-E0.response.uds_hex
+  PASS  obd_session.log R0001-E0.response.decoded.pid_decoded.value
+  PASS  obd_session.log R0001-E0.timing.final_response_latency_ms
+  PASS  obd_session.log R0001-E0.timing.within_limit
+  PASS  obd_session.log R0002-E1.request_line
+  PASS  obd_session.log R0002-E1.request_can_id
+  PASS  obd_session.log R0002-E1.ecu
+  PASS  obd_session.log R0002-E1.service
+  PASS  obd_session.log R0002-E1.status
+  PASS  obd_session.log R0002-E1.response.uds_hex
+  PASS  obd_session.log R0002-E1.response.decoded.vin
+  PASS  obd_session.log R0002-E1.response.line_start
+  PASS  obd_session.log R0002-E1.response.line_end
+  PASS  obd_session.log R0002-E1.timing.final_response_latency_ms
+  PASS  obd_session.log R0003-E0.request_line
+  PASS  obd_session.log R0003-E0.request_can_id
+  PASS  obd_session.log R0003-E0.addressing
+  PASS  obd_session.log R0003-E0.ecu
+  PASS  obd_session.log R0003-E0.service
+  PASS  obd_session.log R0003-E0.status
+  PASS  obd_session.log R0003-E0.response.uds_hex
+  PASS  obd_session.log R0003-E0.timing.final_response_latency_ms
+  PASS  obd_session.log R0003-E2.ecu
+  PASS  obd_session.log R0003-E2.status
+  PASS  obd_session.log R0003-E2.response.uds_hex
+  PASS  obd_session.log R0003-E2.timing.final_response_latency_ms
+  PASS  obd_session.log R0003-E3.ecu
+  PASS  obd_session.log R0003-E3.status
+  PASS  obd_session.log R0003-E3.service
+  PASS  obd_session.log R0003-E3.timing.pending_count
+  PASS  obd_session.log R0003-E3.timing.first_response_latency_ms
+  PASS  obd_session.log R0003-E3.timing.final_response_latency_ms
+  PASS  obd_session.log R0003-E3.timing.within_limit
+  PASS  obd_session.log R0003-E3.response.uds_hex
+  PASS  obd_session.log R0003-E3.pending_responses.0.nrc
+  PASS  obd_session.log R0003-E3.pending_responses.0.line
+  PASS  obd_session.log R0003-E1.ecu
+  PASS  obd_session.log R0003-E1.status
+  PASS  obd_session.log R0003-E1.timeout.reason
+  PASS  obd_session.log R0003-E1.timeout.pending_count
+  PASS  obd_session.log R0003-E4.ecu
+  PASS  obd_session.log R0003-E4.status
+  PASS  obd_session.log R0003-E5.ecu
+  PASS  obd_session.log R0003-E5.status
+  PASS  obd_session.log R0003-E6.ecu
+  PASS  obd_session.log R0003-E6.status
+  PASS  obd_session.log R0003-E7.ecu
+  PASS  obd_session.log R0003-E7.status
+  PASS  obd_session.log R0004-E5.request_line
+  PASS  obd_session.log R0004-E5.request_can_id
+  PASS  obd_session.log R0004-E5.ecu
+  PASS  obd_session.log R0004-E5.service
+  PASS  obd_session.log R0004-E5.status
+  PASS  obd_session.log R0004-E5.response.uds_hex
+  PASS  obd_session.log R0004-E5.response.decoded.did
+  PASS  obd_session.log R0004-E5.response.decoded.vin
+  PASS  obd_session.log R0004-E5.response.line_start
+  PASS  obd_session.log R0004-E5.response.line_end
+  PASS  obd_session.log R0005-E6.request_line
+  PASS  obd_session.log R0005-E6.request_can_id
+  PASS  obd_session.log R0005-E6.ecu
+  PASS  obd_session.log R0005-E6.service
+  PASS  obd_session.log R0005-E6.status
+  PASS  obd_session.log R0005-E6.response.uds_hex
+  PASS  obd_session.log R0005-E6.response.decoded.did_text
+  PASS  obd_session.log R0005-E6.response.line_start
+  PASS  obd_session.log R0005-E6.response.line_end
+  PASS  obd_session.log R0006-E7.request_line
+  PASS  obd_session.log R0006-E7.ecu
+  PASS  obd_session.log R0006-E7.service
+  PASS  obd_session.log R0006-E7.status
+  PASS  obd_session.log R0006-E7.response.uds_hex
+  PASS  obd_session.log R0006-E7.timing.final_response_latency_ms
+  PASS  obd_session.log R0007-E0.request_line
+  PASS  obd_session.log R0007-E0.ecu
+  PASS  obd_session.log R0007-E0.service
+  PASS  obd_session.log R0007-E0.status
+  PASS  obd_session.log R0007-E0.response.kind
+  PASS  obd_session.log R0007-E0.response.nrc
+  PASS  obd_session.log R0007-E0.response.nrc_name
+  PASS  obd_session.log R0007-E0.response.uds_hex
+  PASS  obd_session.log R0008-E1.request_line
+  PASS  obd_session.log R0008-E1.ecu
+  PASS  obd_session.log R0008-E1.service
+  PASS  obd_session.log R0008-E1.status
+  PASS  obd_session.log R0008-E1.timeout.reason
+  PASS  obd_session.log R0009-E0.request_line
+  PASS  obd_session.log R0009-E0.request_can_id
+  PASS  obd_session.log R0009-E0.ecu
+  PASS  obd_session.log R0009-E0.status
+  PASS  obd_session.log R0009-E2.ecu
+  PASS  obd_session.log R0009-E2.status
+  PASS  obd_session.log R0009-E2.timeout.reason
+  PASS  obd_session.log R0009-E2.timeout.pending_count
+  PASS  obd_session.log R0009-E2.timing.pending_count
+  PASS  obd_session.log R0009-E2.pending_responses.0.line
+  PASS  obd_session.log R0009-E7.ecu
+  PASS  obd_session.log R0009-E7.status
+  PASS  obd_session.log R0010-E6.request_line
+  PASS  obd_session.log R0010-E6.request_can_id
+  PASS  obd_session.log R0010-E6.ecu
+  PASS  obd_session.log R0010-E6.service
+  PASS  obd_session.log R0010-E6.status
+  PASS  obd_session.log R0010-E6.request_uds_hex
+  PASS  obd_session.log R0010-E6.response.uds_hex
+  PASS  obd_session.log R0010-E6.response.line_start
+  PASS  obd_session.log R0010-E6.timing.final_response_latency_ms
+  PASS  obd_session.log R0010-E6.timing.within_limit
+  PASS  obd_session.log R0011-E0.request_line
+  PASS  obd_session.log R0011-E0.ecu
+  PASS  obd_session.log R0011-E0.service
+  PASS  obd_session.log R0011-E0.status
+  PASS  obd_session.log R0011-E0.response.uds_hex
+  PASS  obd_session.log R0011-E0.response.decoded.pid_decoded.value
+  PASS  obd_session.log R0011-E0.timing.final_response_latency_ms
+  PASS  obd_session.log R0011-E0.timing.within_limit
+  PASS  obd_session.log unmatched count
+  PASS  plain_candump_spaced.log summary.lines_total=4
+  PASS  plain_candump_spaced.log summary.bad_lines=0
+  PASS  plain_candump_spaced.log summary.frames_in_scope=4
+  PASS  plain_candump_spaced.log summary.requests_total=2
+  PASS  plain_candump_spaced.log summary.result_rows=9
+  PASS  plain_candump_spaced.log summary.answered=2
+  PASS  plain_candump_spaced.log summary.timeout=7
+  PASS  plain_candump_spaced.log summary.corrupt=0
+  PASS  plain_candump_spaced.log summary.corrupt_messages=0
+  PASS  plain_candump_spaced.log R0001-E0.request_line
+  PASS  plain_candump_spaced.log R0001-E0.request_time
+  PASS  plain_candump_spaced.log R0001-E0.ecu
+  PASS  plain_candump_spaced.log R0001-E0.service
+  PASS  plain_candump_spaced.log R0001-E0.status
+  PASS  plain_candump_spaced.log R0001-E0.response.uds_hex
+  PASS  plain_candump_spaced.log R0002-E0.request_line
+  PASS  plain_candump_spaced.log R0002-E0.request_can_id
+  PASS  plain_candump_spaced.log R0002-E0.addressing
+  PASS  plain_candump_spaced.log R0002-E0.status
+  PASS  plain_candump_spaced.log R0002-E0.response.uds_hex
+  PASS  plain_candump_spaced.log R0002-E1.ecu
+  PASS  plain_candump_spaced.log R0002-E1.status
+  PASS  plain_candump_spaced.log R0002-E7.ecu
+  PASS  plain_candump_spaced.log R0002-E7.status
+  PASS  datetime_prefix.log summary.lines_total=2
+  PASS  datetime_prefix.log summary.bad_lines=0
+  PASS  datetime_prefix.log summary.requests_total=1
+  PASS  datetime_prefix.log summary.result_rows=1
+  PASS  datetime_prefix.log summary.answered=1
+  PASS  datetime_prefix.log R0001-E0.request_line
+  PASS  datetime_prefix.log R0001-E0.request_time
+  PASS  datetime_prefix.log R0001-E0.ecu
+  PASS  datetime_prefix.log R0001-E0.service
+  PASS  datetime_prefix.log R0001-E0.status
+  PASS  datetime_prefix.log R0001-E0.response.uds_hex
+  PASS  datetime_prefix.log R0001-E0.response.decoded.pid_decoded.value
+  PASS  datetime_prefix.log R0001-E0.timing.final_response_latency_ms
+  PASS  seq_gap.log summary.lines_total=11
+  PASS  seq_gap.log summary.bad_lines=0
+  PASS  seq_gap.log summary.requests_total=4
+  PASS  seq_gap.log summary.result_rows=4
+  PASS  seq_gap.log summary.answered=3
+  PASS  seq_gap.log summary.timeout=0
+  PASS  seq_gap.log summary.corrupt=1
+  PASS  seq_gap.log summary.corrupt_messages=1
+  PASS  seq_gap.log R0001-E0.request_line
+  PASS  seq_gap.log R0001-E0.ecu
+  PASS  seq_gap.log R0001-E0.status
+  PASS  seq_gap.log R0001-E0.response.uds_hex
+  PASS  seq_gap.log R0002-E1.request_line
+  PASS  seq_gap.log R0002-E1.ecu
+  PASS  seq_gap.log R0002-E1.service
+  PASS  seq_gap.log R0002-E1.status
+  PASS  seq_gap.log R0002-E1.corruption.reason
+  PASS  seq_gap.log R0002-E1.corruption.line
+  PASS  seq_gap.log R0002-E1.corruption.line_start
+  PASS  seq_gap.log R0002-E1.corruption.expected_sequence
+  PASS  seq_gap.log R0002-E1.corruption.actual_sequence
+  PASS  seq_gap.log R0003-E2.request_line
+  PASS  seq_gap.log R0003-E2.ecu
+  PASS  seq_gap.log R0003-E2.status
+  PASS  seq_gap.log R0003-E2.response.uds_hex
+  PASS  seq_gap.log R0004-E0.request_line
+  PASS  seq_gap.log R0004-E0.ecu
+  PASS  seq_gap.log R0004-E0.status
+  PASS  seq_gap.log R0004-E0.response.uds_hex
+  PASS  seq_gap.log corruption[0] sequence_gap@L6
+  PASS  missing_ff.log summary.lines_total=8
+  PASS  missing_ff.log summary.bad_lines=0
+  PASS  missing_ff.log summary.requests_total=3
+  PASS  missing_ff.log summary.result_rows=3
+  PASS  missing_ff.log summary.answered=3
+  PASS  missing_ff.log summary.corrupt=0
+  PASS  missing_ff.log summary.corrupt_messages=1
+  PASS  missing_ff.log R0001-E0.request_line
+  PASS  missing_ff.log R0001-E0.ecu
+  PASS  missing_ff.log R0001-E0.status
+  PASS  missing_ff.log R0002-E0.request_line
+  PASS  missing_ff.log R0002-E0.ecu
+  PASS  missing_ff.log R0002-E0.status
+  PASS  missing_ff.log R0002-E0.response.uds_hex
+  PASS  missing_ff.log R0003-E1.request_line
+  PASS  missing_ff.log R0003-E1.ecu
+  PASS  missing_ff.log R0003-E1.status
+  PASS  missing_ff.log R0003-E1.response.uds_hex
+  PASS  missing_ff.log corruption[0] missing_first_frame@L3
+  PASS  length_mismatch.log summary.lines_total=7
+  PASS  length_mismatch.log summary.bad_lines=0
+  PASS  length_mismatch.log summary.requests_total=3
+  PASS  length_mismatch.log summary.result_rows=3
+  PASS  length_mismatch.log summary.answered=2
+  PASS  length_mismatch.log summary.corrupt=1
+  PASS  length_mismatch.log summary.corrupt_messages=1
+  PASS  length_mismatch.log R0001-E0.request_line
+  PASS  length_mismatch.log R0001-E0.ecu
+  PASS  length_mismatch.log R0001-E0.status
+  PASS  length_mismatch.log R0002-E5.request_line
+  PASS  length_mismatch.log R0002-E5.ecu
+  PASS  length_mismatch.log R0002-E5.service
+  PASS  length_mismatch.log R0002-E5.status
+  PASS  length_mismatch.log R0002-E5.corruption.reason
+  PASS  length_mismatch.log R0002-E5.corruption.line
+  PASS  length_mismatch.log R0002-E5.corruption.line_start
+  PASS  length_mismatch.log R0002-E5.corruption.declared_length
+  PASS  length_mismatch.log R0003-E2.request_line
+  PASS  length_mismatch.log R0003-E2.ecu
+  PASS  length_mismatch.log R0003-E2.status
+  PASS  length_mismatch.log R0003-E2.response.uds_hex
+  PASS  length_mismatch.log corruption[0] length_mismatch@L5
+  PASS  bad_lines.log summary.lines_total=8
+  PASS  bad_lines.log summary.bad_lines=4
+  PASS  bad_lines.log summary.requests_total=2
+  PASS  bad_lines.log summary.result_rows=2
+  PASS  bad_lines.log summary.answered=2
+  PASS  bad_lines.log summary.corrupt_messages=0
+  PASS  bad_lines.log R0001-E0.request_line
+  PASS  bad_lines.log R0001-E0.ecu
+  PASS  bad_lines.log R0001-E0.status
+  PASS  bad_lines.log R0001-E0.response.uds_hex
+  PASS  bad_lines.log R0002-E1.request_line
+  PASS  bad_lines.log R0002-E1.ecu
+  PASS  bad_lines.log R0002-E1.status
+  PASS  bad_lines.log R0002-E1.response.uds_hex
+  PASS  bad_lines.log bad_line[0] L3 unrecognized_line
+  PASS  bad_lines.log bad_line[1] L4 bad_hex_payload
+  PASS  bad_lines.log bad_line[2] L5 bad_hex_payload
+  PASS  bad_lines.log bad_line[3] L6 dlc_length_mismatch
+  PASS  truncated_tail.log summary.lines_total=6
+  PASS  truncated_tail.log summary.bad_lines=1
+  PASS  truncated_tail.log summary.frames_in_scope=5
+  PASS  truncated_tail.log summary.requests_total=2
+  PASS  truncated_tail.log summary.result_rows=2
+  PASS  truncated_tail.log summary.answered=1
+  PASS  truncated_tail.log summary.corrupt=1
+  PASS  truncated_tail.log summary.corrupt_messages=1
+  PASS  truncated_tail.log R0001-E0.request_line
+  PASS  truncated_tail.log R0001-E0.ecu
+  PASS  truncated_tail.log R0001-E0.status
+  PASS  truncated_tail.log R0002-E1.request_line
+  PASS  truncated_tail.log R0002-E1.ecu
+  PASS  truncated_tail.log R0002-E1.service
+  PASS  truncated_tail.log R0002-E1.status
+  PASS  truncated_tail.log R0002-E1.corruption.reason
+  PASS  truncated_tail.log R0002-E1.corruption.line
+  PASS  truncated_tail.log R0002-E1.corruption.line_start
+  PASS  truncated_tail.log corruption[0] length_mismatch@L5
+  PASS  truncated_tail.log bad_line[0] L6 bad_hex_payload
+
+=== 4/5 HTTP API (Docker Compose entrypoint is the same `canuds serve`) ===
+  PASS  server /healthz becomes ready
+  PASS  health payload schema
+  PASS  multipart parse HTTP 200 envelope
+  PASS  multipart session 25 rows
+  PASS  multipart interleaved write pairing
+  PASS  raw upload seq-gap corruption L6
+  PASS  raw upload recovery after corruption
+  PASS  bad-lines reported with line numbers
+  PASS  jsonl endpoint streams result+summary
+  PASS  unknown route 404
+
+=== 5/5 300 MB streaming memory check (<= 64 MiB RSS) ===
+  generated 300.0 MB, 6522196 lines, 2508538 cycles in 21.06s -> /tmp/solo-develop.YwEBHdcs/output/large_candump_300mb.log
+  PASS  large log reached target size
+  parse elapsed 178.5s  peak RSS 22.1 MiB (limit 64 MiB)  rows=2508538 answered=2508538 bad=0 corr=0
+  PASS  peak RSS <= 64 MiB (actual 22.1 MiB)
+  PASS  large log row count == generated cycles
+  PASS  large log parses without corruption/bad lines
+
+============================================================
+RESULT: 314 passed, 0 failed
+ALL CHECKS PASSED
+FINAL_EXIT=0
